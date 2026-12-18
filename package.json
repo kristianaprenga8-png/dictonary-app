@@ -2,6 +2,7 @@
   "name": "dictonary-app",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "homepage": "https://kristianaprenga8-png.github.io/dictonary-app",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
